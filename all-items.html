@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedCox-Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="all-items-page">
+    <!--header-->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">RedCox Clothing</div>
+            <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="all-items.html">All Items</a></li>
+    <li><a href="mens.html">Men</a></li>
+    <li><a href="womens.html">Women</a></li>
+    <li><a href="accessories.html">Accessories</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+            <div class="nav-actions">
+                <button class="cat-btn">
+                    <i class="fas fa-shopping-cart"></i>Cart
+                    <span class="cart-count" id="cart-Count">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!--Hero Section-->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <h1>Premium Fashion</h1>
+            <p>Discover timeless pieces that defines your unique style and elevate your wardrobe</p>
+            <a href="#products" class="cta-btn">Shop Collection</a>
+        </div>
+    </section>
+
+  <!--Products Section-->
+  <section class="products" id="products">
+    <div class="section-title">
+        <h2>Featured Collection</h2>
+        <p>Curated pieces for the modern wardobe</p>
+    </div>
+    <div class="filters">
+    <button class="filter-btn active" onclick="filterProducts('all')"> All Items</button>
+    <button class="filter-btn" onclick="filterProducts('men')">Mens</button>
+    <button class="filter-btn" onclick="filterProducts('women')">Womens</button>
+    <button class="filter-btn" onclick="filterProducts('accessories')"> Accessories</button>
+    </div>
+    <div class="products-grid" id="productGrid">
+        <div class="product-card" data-category="men">
+  <img src="images/tshirt.jpg" alt="T-Shirt">
+  <h3>T-Shirt</h3>
+  <p>₹599</p>
+<button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="men">
+  <img src="images/polo-shirt.jpg" alt="Polo Shirt">
+  <h3>Polo Shirt</h3>
+  <p>₹799</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="men">
+  <img src="images/denim-jacket.jpg" alt="Denim Jacket">
+  <h3>Denim Jacket</h3>
+  <p>₹1499</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="men">
+  <img src="images/blazer.jpg" alt="Blazer">
+  <h3>Blazer</h3>
+  <p>₹2499</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="men">
+  <img src="images/sweater.jpg" alt="Sweater">
+  <h3>Sweater</h3>
+  <p>₹999</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="men">
+  <img src="images/trousers.jpg" alt="Trousers">
+  <h3>Trousers</h3>
+  <p>₹1199</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="women">
+  <img src="images/dress.jpg" alt="Dress">
+  <h3>Dress</h3>
+  <p>₹1799</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="women">
+  <img src="images/blouse.jpg" alt="Blouse">
+  <h3>Blouse</h3>
+  <p>₹899</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="accessories">
+  <img src="images/bag.jpg" alt="Handbag">
+  <h3>Handbag</h3>
+  <p>₹1299</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="accessories">
+  <img src="images/backpack.jpg" alt="Backpack">
+  <h3>Backpack</h3>
+  <p>₹1099</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="accessories">
+  <img src="images/sunglasses.jpg" alt="Sunglasses">
+  <h3>Sunglasses</h3>
+  <p>₹699</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+<div class="product-card" data-category="accessories">
+  <img src="images/watch.jpg" alt="Watch">
+  <h3>Watch</h3>
+  <p>₹1999</p>
+  <button class="add-to-cart">Add to Cart</button>
+</div>
+        
+    </div>
+  </section>
+
+  <!-- Cart modal -->
+    <div class="cart-Modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3><i class="fas fa-shopping-bag"></i> Shopping Cart</h3>
+                <button class="close-cart" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="cartItems">
+                <div class="empty-cart">
+                    <div class="empty-cart-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <p> Your Cart is empty</p>
+                </div>
+            </div>
+            <div class="cart-total" id="cartTotal">
+                <div class="total-price" id="totalPrice">Total:$0.00</div>
+                <button class="checkout-btn" onclick="showCheckout()">Proceed to Checkout</button>
+            </div>
+
+            <div class="checkout-form" id="checkoutForm">
+                <button class="back-to-cart" onclick="hideCheckout()"><i class="fas fa-arrow-left"></i>Back to Cart</button>
+                <form onsubmit="processOrder(event)">
+                    <div class="form-section">
+                        <h4><i class="fas fa-shopping-box"></i> Shipping Information</h4>
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id ="fullName" name="fullName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id ="email" name="email" required>
+                        </div>
+                         <div class="form-group">
+                            <label for="address"> Address</label>
+                            <input type="email" id ="address" name="address" required>
+                        </div>
+                         <div class="form-row">
+                             <div class="form-group">
+                            <label for="city">City</label>
+                            <input type="text" id ="city" name="city" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="zipCode">Zip Code</label>
+                            <input type="text" id ="zipCode" name="zipCode" required>
+                        </div>
+                         </div>
+                         <div class="form-group">
+                            <label for="country">Country</label>
+                            <select name="country" id="country" required>
+                                <option value="">Select Country</option>
+                                <option value="US">United State America</option>
+                                <option value="CA">Canada</option>
+                                <option value="UK">United kingdom</option>
+                                <option value="IND">India</option>
+                                <option value="FR">France</option>
+                                <option value="DE">Denmark</option>
+                                <option value="SL">Sri lanka</option>
+                                <option value="ES">Spain</option>
+                                <option value="IT">Italy</option>
+                                <option value="NL">Netherlands</option>
+                                <option value="JP">Japan</option>
+                            </select>
+                         </div>
+
+                         <div class="form-section">
+                            <h4><i class="fas fa-credit-card"></i>Payment Information</h4>
+                            <div class="payment-methods">
+                                <div class="payment-method active" onclick="selectPayment('credit')"><i class="fas fa-credit-cart"></i> Credit Card</div>
+                                <div class="payment-method" onclick="selectPayment('paypal')"><i class="fab fa-paypal"></i> Credit Card </div>
+                                <div class="payment-method" onclick="selectPayment('apple')"><i class="fab fa-apple-pay"></i>Credit Card</div>
+                            </div>
+
+                            <div class="creditCardForm">
+                                <div class="form-group">
+                                    <label for="cardNumber">Card Number</label>
+                                    <input type="text" id="cardNumber" name="cardNumber"  placeholder="1234 5676 7890 4589" required>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                    <label for="expiryDate">Expiry Date</label>
+                                    <input type="text" id="expiryDate" name="expiryDate"  placeholder="MM/YY" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="cardName"> Name on Card</label>
+                                    <input type="text" id="cardName" name="cardName"  placeholder="" required>
+                                </div>
+
+                                </div>
+                            </div>
+                         </div>
+
+                         <div class="total-price" id="checkoutTotal">Total:$0.00</div>
+                         <button type="submit" class="place-order-btn"><i class="fas fa-rocket"></i> Order</button>
+                         </form>
+                    </div>
+                
+            </div>
+    </div>
+
+    <!-- footer -->
+     <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms of Services</a>
+                <a href="#returns">Returns & Exchange</a>
+                <a href="#shipping">Shipping Info</a>
+                <a href="#support"> Customer Support</a>
+            </div>
+            <p> &copy; 2026 Luxe Premium Fashion. All Rights reserved</p>
+        </div>
+     </footer>
+   
+
+</body>
+</html>
