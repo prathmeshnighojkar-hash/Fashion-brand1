@@ -5,6 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | RedCox Clothing</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+  body { background: #f7f7f7; }
+  .ab-hero { padding: 150px 20px 100px; text-align: center; color: #fff;
+    background: linear-gradient(135deg, #222428, #222428); }
+  .ab-hero h1 { color: #fff; font-size: 44px; margin-bottom: 12px; }
+  .ab-strip, .ab-cards { display: flex; flex-wrap: wrap; gap: 30px;
+    max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+  .ab-strip { margin-top: -35px; }
+  .ab-strip div, .ab-cards div { background: #fff; border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); text-align: center; }
+  .ab-strip div { flex: 1 1 200px; padding: 24px; font-weight: bold; color: #222428; }
+  .ab-cards { padding-top: 60px; }
+  .ab-cards div { flex: 1 1 320px; padding: 40px 30px; transition: 0.3s; }
+  .ab-cards div:hover { transform: translateY(-8px); }
+  .ab-cards h3 { font-size: 28px; color: #222428; margin-bottom: 18px; }
+  .ab-cards p { color: #555; line-height: 1.8; margin-bottom: 12px; }
+  .ab-cta { text-align: center; padding: 70px 20px; }
+  .ab-cta a { display: inline-block; margin-top: 20px; padding: 12px 34px;
+    background: #222428; color: #fff; border-radius: 30px; text-decoration: none; }
+</style>
 </head>
 <body>
 
@@ -22,24 +42,35 @@
         </ul>
     </nav>
 </header>
-
-<section class="section-title">
-    <h1>About RedCox</h1>
-    <p>Style that defines you.</p>
+<section class="ab-hero">
+  <h1>About RedCox Clothing</h1>
+  <p>Style that feels good, at prices that feel right.</p>
 </section>
 
-<section class="about-section">
-    <h2>Our Story</h2>
-    <p>Welcome to RedCox Clothing, where fashion meets confidence.
-    We believe that every outfit tells a story and every person
-    deserves to express their unique style.</p>
+<section class="ab-strip">
+  <div>Quality</div>
+  <div>Comfort</div>
+  <div>Fair Prices</div>
+</section>
 
-    <h2>Our Mission</h2>
-    <p>Our mission is to provide stylish, comfortable and quality
-    fashion for everyone at affordable prices.</p>
+<section class="ab-cards">
+  <div>
+    <h3>Our Values</h3>
+    <p>We believe fashion should make you feel comfortable and confident.</p>
+    <p>We focus on soft fabrics, neat finishing and styles for daily wear as well as special occasions.</p>
+    <p>Whether you like simple basics or bold looks, there is something for you.</p>
+  </div>
+  <div>
+    <h3>Our Promise</h3>
+    <p>We promise to make your shopping simple and enjoyable.</p>
+    <p>Clear categories for Men, Women and Accessories help you find your favourites quickly.</p>
+    <p>We will keep listening, improving and adding fresh styles.</p>
+  </div>
+</section>
 
-    <h2>Why Choose Us?</h2>
-    <p>Trendy Collections | Quality Products | Affordable Fashion</p>
+<section class="ab-cta">
+  <h2>Find your next favourite outfit</h2>
+  <a href="all-items.html">Shop Now</a>
 </section>
 
 </body>
