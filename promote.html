@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promote Your Business - RedCox-Premium</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">RedCox Clothing</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="all-items.html">All Items</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="promote.html">Promote Your Business</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cat-btn">
+          <i class="fas fa-shopping-cart"></i>Cart
+          <span class="cart-count" id="cart-Count">0</span>
+        </button>
+        <a href="login.html" class="auth-btn">Login</a>
+        <a href="signup.html" class="auth-btn signup-btn">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="promote-box">
+  <h2>Promote Your Business</h2>
+  <p class="promote-subtext">Fill in your details to Promote your brand or business with Redcox Clothing.</p>
+
+  <form class="promote-form" onsubmit="event.preventDefault(); alert('Request submitted!'); this.reset();">
+    <div class="form-field">
+      <label>Business Name</label>
+      <input type="text" required placeholder="Name of your business">
+    </div>
+
+    <div class="form-field">
+      <label>Email / Phone</label>
+      <input type="text" required placeholder="Contact detail">
+    </div>
+
+    <div class="form-field">
+      <label>Promotion Details</label>
+      <textarea rows="4" required placeholder="Write about the promotion"></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">Submit</button>
+  </form>
+</main>
+</body>
+</html>
