@@ -18,7 +18,7 @@
         <li><a href="womens.html">Women</a></li>
         <li><a href="accessories.html">Accessories</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
         <li><a href="promote.html">Promote Your Business</a></li>
       </ul>
       <div class="nav-actions">
@@ -32,28 +32,76 @@
     </nav>
   </header>
 
-  <main class="promote-box">
-  <h2>Promote Your Business</h2>
-  <p class="promote-subtext">Fill in your details to Promote your brand or business with Redcox Clothing.</p>
+  <section class="page-hero">
+  <h1>Promote Your Business</h1>
+  <p>Fill in your details to promote your brand or business with RedCox Clothing</p>
+</section>
 
-  <form class="promote-form" onsubmit="event.preventDefault(); alert('Request submitted!'); this.reset();">
-    <div class="form-field">
-      <label>Business Name</label>
-      <input type="text" required placeholder="Name of your business">
+<main class="page-main two-col-grid">
+  <div class="info-card">
+    <h2>Get in Touch</h2>
+    <p class="card-sub">Tell us about your business and we'll get back to you soon!</p>
+
+    <form class="clean-form" action="#" method="post">
+      <div class="form-field">
+        <label for="biz-name">Business Name *</label>
+        <input id="biz-name" type="text" required placeholder="Enter your business name">
+      </div>
+
+      <div class="form-field">
+        <label for="biz-contact">Email / Phone *</label>
+        <input id="biz-contact" type="text" required placeholder="Enter your email or phone number">
+      </div>
+
+      <div class="form-field">
+        <label for="biz-details">Promotion Details *</label>
+        <textarea id="biz-details" rows="4" required placeholder="Tell us about your promotion, offers or collaboration idea..."></textarea>
+      </div>
+
+      <button type="submit" class="primary-btn">Submit Request</button>
+    </form>
+  </div>
+
+  <aside class="info-card side-card">
+    <h2>Contact Us</h2>
+    <p class="card-sub">You can also reach out to us through:</p>
+
+    <div class="detail-item">
+      <strong>Email Us</strong>
+      <p>support@redcox.com</p>
     </div>
 
-    <div class="form-field">
-      <label>Email / Phone</label>
-      <input type="text" required placeholder="Contact detail">
+    <div class="detail-item">
+      <strong>Call Us</strong>
+      <p>+91 98765 43210</p>
     </div>
 
-    <div class="form-field">
-      <label>Promotion Details</label>
-      <textarea rows="4" required placeholder="Write about the promotion"></textarea>
+    <div class="detail-item">
+      <strong>Our Address</strong>
+      <p>RedCox Clothing, Indore, MP 452001</p>
     </div>
 
-    <button type="submit" class="submit-btn">Submit</button>
-  </form>
+    <div class="social-row">
+      <span>Follow Us</span>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="showcase-box">
+      <img src="images/denim-jacket.jpg" alt="RedCox Clothing Showcase">
+    </div>
+  </aside>
 </main>
+
+<section class="trust-strip">
+  <div class="trust-item"><i class="fas fa-shield-alt"></i><span>Trusted Brand</span></div>
+  <div class="trust-item"><i class="fas fa-truck"></i><span>Fast Delivery</span></div>
+  <div class="trust-item"><i class="fas fa-tag"></i><span>Best Prices</span></div>
+  <div class="trust-item"><i class="fas fa-headset"></i><span>24/7 Support</span></div>
+</section>
 </body>
 </html>

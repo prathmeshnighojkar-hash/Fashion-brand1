@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | RedCox Clothing</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
   .contact-banner {
     margin: 0;
@@ -39,29 +40,83 @@
             <li><a href="womens.html">Women</a></li>
             <li><a href="accessories.html">Accessories</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
             <li><a href="promote.html"> Promote Your Bussiness</a></li>
         
         </ul>
     </nav>
 </header>
-<section class="contact-banner">
+<section class="page-hero">
   <h1>Contact Us</h1>
   <p>We would love to hear from you!</p>
 </section>
 
-<section class="contact-section">
-    <h2>Get In Touch</h2>
-    <p>Have a question? Send us a message.</p>
+<main class="page-main two-col-grid">
+  <div class="info-card">
+    <h2>Get in Touch</h2>
+    <p class="card-sub">Have a question? Send us a message and our team will reply shortly.</p>
 
-    <form>
-        <input type="text" placeholder="Your Name" required>
-        <input type="email" placeholder="Your Email" required>
-        <input type="text" placeholder="Subject" required>
-        <textarea placeholder="Your Message" rows="5" required></textarea>
-        <button type="submit">Send Message</button>
+    <form class="clean-form" action="#" method="post">
+      <div class="form-field">
+        <label for="contact-name">Your Name *</label>
+        <input id="contact-name" type="text" required placeholder="Your Name">
+      </div>
+
+      <div class="form-field">
+        <label for="contact-email">Your Email *</label>
+        <input id="contact-email" type="email" required placeholder="Your Email">
+      </div>
+
+      <div class="form-field">
+        <label for="contact-subject">Subject *</label>
+        <input id="contact-subject" type="text" required placeholder="Subject">
+      </div>
+
+      <div class="form-field">
+        <label for="contact-msg">Your Message *</label>
+        <textarea id="contact-msg" rows="5" required placeholder="Your Message"></textarea>
+      </div>
+
+      <button type="submit" class="primary-btn">Send Message</button>
     </form>
-</section>
+  </div>
 
+  <aside class="info-card side-card">
+    <h2>Contact Info</h2>
+    <p class="card-sub">Reach RedCox Clothing directly:</p>
+
+    <div class="detail-item">
+      <strong>Email Us</strong>
+      <p>support@redcox.com</p>
+    </div>
+
+    <div class="detail-item">
+      <strong>Call Us</strong>
+      <p>+91 98765 43210</p>
+    </div>
+
+    <div class="detail-item">
+      <strong>Our Address</strong>
+      <p>RedCox Clothing, Indore, MP 452001</p>
+    </div>
+
+    <div class="social-row">
+      <span>Follow Us</span>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<section class="trust-strip">
+  <div class="trust-item"><i class="fas fa-shield-alt"></i><span>Trusted Brand</span></div>
+  <div class="trust-item"><i class="fas fa-truck"></i><span>Fast Delivery</span></div>
+  <div class="trust-item"><i class="fas fa-tag"></i><span>Best Prices</span></div>
+  <div class="trust-item"><i class="fas fa-headset"></i><span>24/7 Support</span></div>
+</section>
 </body>
 </html>
