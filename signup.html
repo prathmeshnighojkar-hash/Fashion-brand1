@@ -1,32 +1,193 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign Up | RedCox Clothing</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up — RedCox Clothing</title>
+  <meta name="description" content="Create your RedCox Clothing account to shop faster and stay updated on new collections.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="theme.css">
 </head>
-<body>
+<body class="rcx-body">
 
-<div class="auth-container">
-    <h1>Create Account</h1>
-    <p>Join RedCox Clothing</p>
-
-    <form>
-        <input type="text" placeholder="Full Name" required>
-        <input type="email" placeholder="Email Address" required>
-        <input type="password" placeholder="Password" required>
-        <input type="password" placeholder="Confirm Password" required>
-
-        <button type="submit">Sign Up</button>
-    </form>
-
-    <p>Already have an account?
+  <header class="rcx-header">
+    <nav class="rcx-nav" aria-label="Main navigation">
+      <a href="index.html" class="rcx-logo"><span class="logo-red">RedCox</span> <span class="logo-dark">Clothing</span></a>
+      <ul class="rcx-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="all-items.html">All Items</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="promote.html" class="nav-promote">Promote Your Business</a></li>
+      </ul>
+      <div class="rcx-nav-actions">
+        <button type="button" class="rcx-cart-btn" id="cartTrigger" aria-label="Open shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="rcx-cart-count cart-count" id="cart-Count">0</span>
+        </button>
+        <div class="rcx-auth-links">
+          <a href="login.html">Login</a>
+          <span class="rcx-auth-divider" aria-hidden="true">|</span>
+          <a href="signup.html" class="active" aria-current="page">Sign Up</a>
+        </div>
+        <button type="button" class="rcx-menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+    <div class="rcx-mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="all-items.html">All Items</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="promote.html">Promote Your Business</a></li>
+      </ul>
+      <div class="rcx-mobile-auth">
         <a href="login.html">Login</a>
-    </p>
+        <a href="signup.html" class="signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
 
-    <a href="index.html">Back to Home</a>
-</div>
+  <main class="rcx-page-content" style="margin-top: var(--rcx-nav-h);">
+    <section class="rcx-auth-wrap">
+      <div class="rcx-auth-card">
+        <div class="rcx-auth-visual">
+          <div>
+            <span class="rcx-home-badge" style="margin-bottom: 0.9rem;"><i class="fas fa-sparkles"></i> Join The Community</span>
+            <h2>Create Your <span class="highlight">RedCox</span> Account</h2>
+            <p>Sign up in seconds for faster checkout, saved shopping carts, and first access to fresh drops.</p>
+          </div>
+          <div class="rcx-auth-showcase">
+            <img src="images/promote-hoodies.jpg" alt="RedCox hoodie collection">
+          </div>
+        </div>
 
+        <div class="rcx-auth-form-panel">
+          <h1>Sign Up</h1>
+          <p class="rcx-auth-sub">Join RedCox Clothing — style that fits your vibe.</p>
+
+          <form class="rcx-form" id="signupForm" novalidate>
+            <div class="rcx-alert-error" id="signupErrorBanner" role="alert"></div>
+
+            <div class="rcx-field">
+              <label for="signupName">Full Name <span class="rcx-req">*</span></label>
+              <input id="signupName" type="text" placeholder="Enter your full name" autocomplete="name" required>
+              <div class="rcx-error-msg"></div>
+            </div>
+
+            <div class="rcx-field">
+              <label for="signupEmail">Email Address <span class="rcx-req">*</span></label>
+              <input id="signupEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+              <div class="rcx-error-msg"></div>
+            </div>
+
+            <div class="rcx-field">
+              <label for="signupPassword">Password <span class="rcx-req">*</span></label>
+              <div class="rcx-pw-wrap">
+                <input id="signupPassword" type="password" placeholder="Create a password (min 6 chars)" autocomplete="new-password" required>
+                <button type="button" class="rcx-pw-toggle" data-target="signupPassword" aria-label="Show password">
+                  <i class="fas fa-eye"></i>
+                </button>
+              </div>
+              <div class="rcx-error-msg"></div>
+            </div>
+
+            <div class="rcx-field">
+              <label for="signupConfirm">Confirm Password <span class="rcx-req">*</span></label>
+              <div class="rcx-pw-wrap">
+                <input id="signupConfirm" type="password" placeholder="Confirm your password" autocomplete="new-password" required>
+                <button type="button" class="rcx-pw-toggle" data-target="signupConfirm" aria-label="Show password">
+                  <i class="fas fa-eye"></i>
+                </button>
+              </div>
+              <div class="rcx-error-msg"></div>
+            </div>
+
+            <button type="submit" class="rcx-btn rcx-btn-primary" style="width: 100%; margin-top: 0.35rem;">
+              <i class="fas fa-user-plus"></i> Create Account
+            </button>
+          </form>
+
+          <div class="rcx-success-panel" id="signupSuccessPanel" role="status">
+            <div class="rcx-success-icon"><i class="fas fa-check"></i></div>
+            <h3>Account Created!</h3>
+            <p id="signupSuccessText">Welcome to RedCox Clothing! Taking you to the home page...</p>
+          </div>
+
+          <div class="rcx-auth-switch">
+            Already have an account? <a href="login.html">Login</a>
+          </div>
+          <a href="index.html" class="rcx-auth-back"><i class="fas fa-arrow-left"></i> Back to Home</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="rcx-benefits" aria-label="Store benefits">
+      <div class="rcx-benefits-grid">
+        <div class="rcx-benefit"><i class="fas fa-shield-halved"></i><span>Trusted Brand</span></div>
+        <div class="rcx-benefit"><i class="fas fa-truck-fast"></i><span>Fast Delivery</span></div>
+        <div class="rcx-benefit"><i class="fas fa-tag"></i><span>Best Prices</span></div>
+        <div class="rcx-benefit"><i class="fas fa-headset"></i><span>24/7 Support</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rcx-footer">
+    <div class="rcx-footer-top">
+      <div class="rcx-footer-brand">
+        <a href="index.html" class="rcx-footer-logo"><span class="logo-red">RedCox</span> <span class="logo-light">Clothing</span></a>
+        <p>Fashion that fits your vibe. Modern essentials for Men, Women &amp; Accessories at fair prices.</p>
+        <div class="rcx-footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Shop</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="all-items.html">All Items</a></li>
+          <li><a href="mens.html">Men</a></li>
+          <li><a href="womens.html">Women</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Company</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="promote.html">Promote Your Business</a></li>
+        </ul>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Contact</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="mailto:support@redcox.com"><i class="fas fa-envelope"></i> support@redcox.com</a></li>
+          <li><a href="tel:+919876543210"><i class="fas fa-phone"></i> +91 98765 43210</a></li>
+          <li><span class="rcx-footer-contact-line"><i class="fas fa-location-dot"></i> Indore, MP – 452001</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rcx-footer-bottom">
+      <span>&copy; 2026 RedCox Clothing. All rights reserved.</span>
+      <span>Made with style in Indore, India.</span>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>

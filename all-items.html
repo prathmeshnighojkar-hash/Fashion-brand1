@@ -1,249 +1,243 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RedCox-Premium</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Items — RedCox Clothing</title>
+  <meta name="description" content="Browse all RedCox Clothing products with category filters, search, and sorting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="theme.css">
 </head>
-<body class="all-items-page">
-    <!--header-->
-    <header class="header">
-        <nav class="nav">
-            <div class="logo">RedCox Clothing</div>
-            <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="all-items.html">All Items</a></li>
-    <li><a href="mens.html">Men</a></li>
-    <li><a href="womens.html">Women</a></li>
-    <li><a href="accessories.html">Accessories</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="contact.html">Contact Us</a></li>
-</ul>
-            <div class="nav-actions">
-                <button class="cat-btn">
-                    <i class="fas fa-shopping-cart"></i>Cart
-                    <span class="cart-count" id="cart-Count">0</span>
-                </button>
-            </div>
-        </nav>
-    </header>
+<body class="rcx-body">
 
-    <!--Hero Section-->
-    <section class="hero" id="home">
-        <div class="hero-bg"></div>
-        <div class="hero-content">
-            <h1>Premium Fashion</h1>
-            <p>Discover timeless pieces that defines your unique style and elevate your wardrobe</p>
-            <a href="#products" class="cta-btn">Shop Collection</a>
+  <!-- Header -->
+  <header class="rcx-header">
+    <nav class="rcx-nav" aria-label="Main navigation">
+      <a href="index.html" class="rcx-logo"><span class="logo-red">RedCox</span> <span class="logo-dark">Clothing</span></a>
+      <ul class="rcx-nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="all-items.html" class="active" aria-current="page">All Items</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="promote.html" class="nav-promote">Promote Your Business</a></li>
+      </ul>
+      <div class="rcx-nav-actions">
+        <button type="button" class="rcx-cart-btn" id="cartTrigger" aria-label="Open shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="rcx-cart-count cart-count" id="cart-Count">0</span>
+        </button>
+        <div class="rcx-auth-links">
+          <a href="login.html">Login</a>
+          <span class="rcx-auth-divider" aria-hidden="true">|</span>
+          <a href="signup.html">Sign Up</a>
         </div>
+        <button type="button" class="rcx-menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+    <div class="rcx-mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="all-items.html" class="active">All Items</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="promote.html">Promote Your Business</a></li>
+      </ul>
+      <div class="rcx-mobile-auth">
+        <a href="login.html">Login</a>
+        <a href="signup.html" class="signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="rcx-page-content">
+    <!-- Hero Banner -->
+    <section class="rcx-hero">
+      <div class="rcx-hero-inner">
+        <div class="rcx-hero-art rcx-hero-art-left" aria-hidden="true">
+          <svg viewBox="0 0 220 160" fill="none"><g transform="rotate(-12 110 80)"><path d="M108 42C108 31 116 24 125 24C134 24 140 31 140 39C140 48 131 53 122 57C114 60 110 64 110 72" stroke="#4b5563" stroke-width="6.5" stroke-linecap="round"/><path d="M110 70L24 118C16 122 19 135 28 135H192C201 135 204 122 196 118L110 70Z" stroke="#4b5563" stroke-width="7.5" stroke-linejoin="round"/></g></svg>
+        </div>
+        <div class="rcx-hero-copy">
+          <h1>Shop All <span class="highlight">Items</span></h1>
+          <p>Curated essentials for Men, Women &amp; Accessories — filter, search, and find your next favourite look.</p>
+          <div class="rcx-hero-accent"></div>
+        </div>
+        <div class="rcx-hero-art rcx-hero-art-right" aria-hidden="true">
+          <svg viewBox="0 0 220 160" fill="none"><rect x="44" y="34" width="132" height="106" rx="18" fill="#1f2027" stroke="#f43f5e" stroke-width="5"/><path d="M80 34V26C80 12 93 4 110 4C127 4 140 12 140 26V34" stroke="#f43f5e" stroke-width="6" stroke-linecap="round"/><circle cx="110" cy="87" r="24" fill="#e11d48" opacity="0.25"/><path d="M98 87L107 96L124 78" stroke="#fb7185" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
     </section>
 
-  <!--Products Section-->
-  <section class="products" id="products">
-    <div class="section-title">
-        <h2 style="color:white;">Featured Collection</h2>
-        <p>Curated pieces for the modern wardobe</p>
-    </div>
-    <div class="filters">
-    <button class="filter-btn active" onclick="filterProducts('all')"> All Items</button>
-    <button class="filter-btn" onclick="filterProducts('men')">Mens</button>
-    <button class="filter-btn" onclick="filterProducts('women')">Womens</button>
-    <button class="filter-btn" onclick="filterProducts('accessories')"> Accessories</button>
-    </div>
-    <div class="products-grid" id="productGrid">
-        <div class="product-card" data-category="men">
-  <img src="images/tshirt.jpg" alt="T-Shirt">
-  <h3>T-Shirt</h3>
-  <button type="button" class="prize-btn">₹599</button>
-<button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/polo-shirt.jpg" alt="Polo Shirt">
-  <h3>Polo Shirt</h3>
-  <button type="button" class="prize-btn">₹799</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/denim-jacket.jpg" alt="Denim Jacket">
-  <h3>Denim Jacket</h3>
-  <button type="button" class="prize-btn">₹1499</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/blazer.jpg" alt="Blazer">
-  <h3>Blazer</h3>
-  <button type="button" class="prize-btn">₹2499</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/sweater.jpg" alt="Sweater">
-  <h3>Sweater</h3>
-  <button type="button" class="prize-btn">₹999</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/trousers.jpg" alt="Trousers">
-  <h3>Trousers</h3>
-  <button type="button" class="prize-btn">₹1199</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="women">
-  <img src="images/dress.jpg" alt="Dress">
-  <h3>Dress</h3>
-  <button type="button" class="prize-btn">₹1799</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="women">
-  <img src="images/blouse.jpg" alt="Blouse">
-  <h3>Blouse</h3>
-  <button type="button" class="prize-btn">₹1399</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="accessories">
-  <img src="images/bag.jpg" alt="Handbag">
-  <h3>Handbag</h3>
-  <button type="button" class="prize-btn">₹1299</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="accessories">
-  <img src="images/backpack.jpg" alt="Backpack">
-  <h3>Backpack</h3>
-  <button type="button" class="prize-btn">₹1099</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="accessories">
-  <img src="images/sunglasses.jpg" alt="Sunglasses">
-  <h3>Sunglasses</h3>
-  <button type="button" class="prize-btn">₹999</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="accessories">
-  <img src="images/watch.jpg" alt="Watch">
-  <h3>Watch</h3>
-  <button type="button" class="prize-btn">₹1899</button>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-        
-    </div>
-  </section>
-
-  <!-- Cart modal -->
-    <div class="cart-Modal" id="cartModal">
-        <div class="cart-content">
-            <div class="cart-header">
-                <h3><i class="fas fa-shopping-bag"></i> Shopping Cart</h3>
-                <button class="close-cart" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+    <!-- Catalog -->
+    <section class="rcx-section">
+      <div class="rcx-container">
+        <div class="rcx-shop-toolbar">
+          <div class="rcx-filter-pills" role="group" aria-label="Filter by category">
+            <button type="button" class="rcx-filter-btn active" data-filter="all">All Items</button>
+            <button type="button" class="rcx-filter-btn" data-filter="men">Men</button>
+            <button type="button" class="rcx-filter-btn" data-filter="women">Women</button>
+            <button type="button" class="rcx-filter-btn" data-filter="accessories">Accessories</button>
+          </div>
+          <div class="rcx-toolbar-right">
+            <div class="rcx-search-box">
+              <i class="fas fa-search"></i>
+              <input type="search" id="productSearch" placeholder="Search products..." aria-label="Search products">
             </div>
-
-            <div class="cartItems">
-                <div class="empty-cart">
-                    <div class="empty-cart-icon"><i class="fas fa-shopping-cart"></i></div>
-                    <p> Your Cart is empty</p>
-                </div>
-            </div>
-            <div class="cart-total" id="cartTotal">
-                <div class="total-price" id="totalPrice">Total:$0.00</div>
-                <button class="checkout-btn" onclick="showCheckout()">Proceed to Checkout</button>
-            </div>
-
-            <div class="checkout-form" id="checkoutForm">
-                <button class="back-to-cart" onclick="hideCheckout()"><i class="fas fa-arrow-left"></i>Back to Cart</button>
-                <form onsubmit="processOrder(event)">
-                    <div class="form-section">
-                        <h4><i class="fas fa-shopping-box"></i> Shipping Information</h4>
-                        <div class="form-group">
-                            <label for="fullName">Full Name</label>
-                            <input type="text" id ="fullName" name="fullName" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id ="email" name="email" required>
-                        </div>
-                         <div class="form-group">
-                            <label for="address"> Address</label>
-                            <input type="email" id ="address" name="address" required>
-                        </div>
-                         <div class="form-row">
-                             <div class="form-group">
-                            <label for="city">City</label>
-                            <input type="text" id ="city" name="city" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="zipCode">Zip Code</label>
-                            <input type="text" id ="zipCode" name="zipCode" required>
-                        </div>
-                         </div>
-                         <div class="form-group">
-                            <label for="country">Country</label>
-                            <select name="country" id="country" required>
-                                <option value="">Select Country</option>
-                                <option value="US">United State America</option>
-                                <option value="CA">Canada</option>
-                                <option value="UK">United kingdom</option>
-                                <option value="IND">India</option>
-                                <option value="FR">France</option>
-                                <option value="DE">Denmark</option>
-                                <option value="SL">Sri lanka</option>
-                                <option value="ES">Spain</option>
-                                <option value="IT">Italy</option>
-                                <option value="NL">Netherlands</option>
-                                <option value="JP">Japan</option>
-                            </select>
-                         </div>
-
-                         <div class="form-section">
-                            <h4><i class="fas fa-credit-card"></i>Payment Information</h4>
-                            <div class="payment-methods">
-                                <div class="payment-method active" onclick="selectPayment('credit')"><i class="fas fa-credit-cart"></i> Credit Card</div>
-                                <div class="payment-method" onclick="selectPayment('paypal')"><i class="fab fa-paypal"></i> Credit Card </div>
-                                <div class="payment-method" onclick="selectPayment('apple')"><i class="fab fa-apple-pay"></i>Credit Card</div>
-                            </div>
-
-                            <div class="creditCardForm">
-                                <div class="form-group">
-                                    <label for="cardNumber">Card Number</label>
-                                    <input type="text" id="cardNumber" name="cardNumber"  placeholder="1234 5676 7890 4589" required>
-                                </div>
-                                <div class="form-row">
-                                    <div class="form-group">
-                                    <label for="expiryDate">Expiry Date</label>
-                                    <input type="text" id="expiryDate" name="expiryDate"  placeholder="MM/YY" required>
-                                </div>
-                                <div class="form-group">
-                                    <label for="cardName"> Name on Card</label>
-                                    <input type="text" id="cardName" name="cardName"  placeholder="" required>
-                                </div>
-
-                                </div>
-                            </div>
-                         </div>
-
-                         <div class="total-price" id="checkoutTotal">Total:$0.00</div>
-                         <button type="submit" class="place-order-btn"><i class="fas fa-rocket"></i> Order</button>
-                         </form>
-                    </div>
-                
-            </div>
-    </div>
-
-    <!-- footer -->
-     <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="#privacy">Privacy Policy</a>
-                <a href="#terms">Terms of Services</a>
-                <a href="#returns">Returns & Exchange</a>
-                <a href="#shipping">Shipping Info</a>
-                <a href="#support"> Customer Support</a>
-            </div>
-            <p> &copy; 2026 Luxe Premium Fashion. All Rights reserved</p>
+            <select id="productSort" class="rcx-sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
         </div>
-     </footer>
-   
 
+        <div class="rcx-result-meta">
+          <span id="resultCount">Showing 12 items</span>
+          <span>Free delivery on orders above ₹999</span>
+        </div>
+
+        <div class="rcx-products-grid" id="productGrid" data-default-filter="all">
+          <article class="rcx-product-card" data-category="men" data-name="T-Shirt" data-price="599">
+            <div class="rcx-product-media"><span class="rcx-product-badge">Essential</span><img src="images/tshirt.jpg" alt="T-Shirt"></div>
+            <div class="rcx-product-body"><h3>T-Shirt</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹599</span><span class="rcx-product-cat-tag">Men</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="tshirt" data-product-name="T-Shirt" data-product-price="599" data-product-category="men" data-product-image="images/tshirt.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="men" data-name="Polo Shirt" data-price="799">
+            <div class="rcx-product-media"><img src="images/polo-shirt.jpg" alt="Polo Shirt"></div>
+            <div class="rcx-product-body"><h3>Polo Shirt</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹799</span><span class="rcx-product-cat-tag">Men</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="polo-shirt" data-product-name="Polo Shirt" data-product-price="799" data-product-category="men" data-product-image="images/polo-shirt.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="men" data-name="Denim Jacket" data-price="1499">
+            <div class="rcx-product-media"><span class="rcx-product-badge">Bestseller</span><img src="images/denim-jacket.jpg" alt="Denim Jacket"></div>
+            <div class="rcx-product-body"><h3>Denim Jacket</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹1,499</span><span class="rcx-product-cat-tag">Men</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="denim-jacket" data-product-name="Denim Jacket" data-product-price="1499" data-product-category="men" data-product-image="images/denim-jacket.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="men" data-name="Blazer" data-price="2499">
+            <div class="rcx-product-media"><span class="rcx-product-badge">Premium</span><img src="images/blazer.jpg" alt="Blazer"></div>
+            <div class="rcx-product-body"><h3>Blazer</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹2,499</span><span class="rcx-product-cat-tag">Men</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="blazer" data-product-name="Blazer" data-product-price="2499" data-product-category="men" data-product-image="images/blazer.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="men" data-name="Sweater" data-price="999">
+            <div class="rcx-product-media"><img src="images/sweater.jpg" alt="Sweater"></div>
+            <div class="rcx-product-body"><h3>Sweater</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹999</span><span class="rcx-product-cat-tag">Men</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="sweater" data-product-name="Sweater" data-product-price="999" data-product-category="men" data-product-image="images/sweater.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="men" data-name="Trousers" data-price="1199">
+            <div class="rcx-product-media"><img src="images/trousers.jpg" alt="Trousers"></div>
+            <div class="rcx-product-body"><h3>Trousers</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹1,199</span><span class="rcx-product-cat-tag">Men</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="trousers" data-product-name="Trousers" data-product-price="1199" data-product-category="men" data-product-image="images/trousers.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="women" data-name="Dress" data-price="1799">
+            <div class="rcx-product-media"><span class="rcx-product-badge">New</span><img src="images/dress.jpg" alt="Dress"></div>
+            <div class="rcx-product-body"><h3>Dress</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹1,799</span><span class="rcx-product-cat-tag">Women</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="dress" data-product-name="Dress" data-product-price="1799" data-product-category="women" data-product-image="images/dress.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="women" data-name="Blouse" data-price="1399">
+            <div class="rcx-product-media"><img src="images/blouse.jpg" alt="Blouse"></div>
+            <div class="rcx-product-body"><h3>Blouse</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹1,399</span><span class="rcx-product-cat-tag">Women</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="blouse" data-product-name="Blouse" data-product-price="1399" data-product-category="women" data-product-image="images/blouse.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="accessories" data-name="Handbag" data-price="1299">
+            <div class="rcx-product-media"><span class="rcx-product-badge">Trending</span><img src="images/bag.jpg" alt="Handbag"></div>
+            <div class="rcx-product-body"><h3>Handbag</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹1,299</span><span class="rcx-product-cat-tag">Accessories</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="handbag" data-product-name="Handbag" data-product-price="1299" data-product-category="accessories" data-product-image="images/bag.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="accessories" data-name="Backpack" data-price="1099">
+            <div class="rcx-product-media"><img src="images/backpack.jpg" alt="Backpack"></div>
+            <div class="rcx-product-body"><h3>Backpack</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹1,099</span><span class="rcx-product-cat-tag">Accessories</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="backpack" data-product-name="Backpack" data-product-price="1099" data-product-category="accessories" data-product-image="images/backpack.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="accessories" data-name="Sunglasses" data-price="999">
+            <div class="rcx-product-media"><img src="images/sunglasses.jpg" alt="Sunglasses"></div>
+            <div class="rcx-product-body"><h3>Sunglasses</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹999</span><span class="rcx-product-cat-tag">Accessories</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="sunglasses" data-product-name="Sunglasses" data-product-price="999" data-product-category="accessories" data-product-image="images/sunglasses.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+
+          <article class="rcx-product-card" data-category="accessories" data-name="Watch" data-price="1899">
+            <div class="rcx-product-media"><span class="rcx-product-badge">Classic</span><img src="images/watch.jpg" alt="Watch"></div>
+            <div class="rcx-product-body"><h3>Watch</h3><div class="rcx-product-meta"><span class="rcx-product-price">₹1,899</span><span class="rcx-product-cat-tag">Accessories</span></div>
+              <button type="button" class="rcx-add-btn" data-product-id="watch" data-product-name="Watch" data-product-price="1899" data-product-category="accessories" data-product-image="images/watch.jpg"><i class="fas fa-shopping-cart"></i> Add to Cart</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="rcx-benefits" aria-label="Store benefits">
+      <div class="rcx-benefits-grid">
+        <div class="rcx-benefit"><i class="fas fa-shield-halved"></i><span>Trusted Brand</span></div>
+        <div class="rcx-benefit"><i class="fas fa-truck-fast"></i><span>Fast Delivery</span></div>
+        <div class="rcx-benefit"><i class="fas fa-tag"></i><span>Best Prices</span></div>
+        <div class="rcx-benefit"><i class="fas fa-headset"></i><span>24/7 Support</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rcx-footer">
+    <div class="rcx-footer-top">
+      <div class="rcx-footer-brand">
+        <a href="index.html" class="rcx-footer-logo"><span class="logo-red">RedCox</span> <span class="logo-light">Clothing</span></a>
+        <p>Fashion that fits your vibe. Modern essentials for Men, Women &amp; Accessories at fair prices.</p>
+        <div class="rcx-footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Shop</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="all-items.html" class="active">All Items</a></li>
+          <li><a href="mens.html">Men</a></li>
+          <li><a href="womens.html">Women</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Company</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="promote.html">Promote Your Business</a></li>
+        </ul>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Contact</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="mailto:support@redcox.com"><i class="fas fa-envelope"></i> support@redcox.com</a></li>
+          <li><a href="tel:+919876543210"><i class="fas fa-phone"></i> +91 98765 43210</a></li>
+          <li><span class="rcx-footer-contact-line"><i class="fas fa-location-dot"></i> Indore, MP – 452001</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rcx-footer-bottom">
+      <span>&copy; 2026 RedCox Clothing. All rights reserved.</span>
+      <span>Made with style in Indore, India.</span>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>

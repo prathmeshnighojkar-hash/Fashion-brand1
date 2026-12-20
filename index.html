@@ -1,303 +1,341 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RedCox-Premium</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RedCox Clothing — Fashion That Fits Your Vibe</title>
+  <meta name="description" content="Shop modern fashion for Men, Women &amp; Accessories at RedCox Clothing. Quality fabrics, fair prices, and fast delivery across India.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="theme.css">
 </head>
-<body>
-    <!--header-->
-    <header class="header">
-        <nav class="nav">
-            <div class="logo">RedCox Clothing</div>
-            <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="all-items.html">All Items</a></li>
-    <li><a href="mens.html">Men</a></li>
-    <li><a href="womens.html">Women</a></li>
-    <li><a href="accessories.html">Accessories</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="contact.html">Contact Us</a></li>
-    <li><a href="promote.html">Promote Your Business</a></li>
-    
+<body class="rcx-body">
 
-</ul>
-            <div class="nav-actions">
-                <button class="cat-btn">
-                    <i class="fas fa-shopping-cart"></i>Cart
-                    <span class="cart-count" id="cart-Count">0</span>
-                </button>
-                <a href="login.html" class="auth-btn">Login</a>
-<a href="signup.html" class="auth-btn signup-btn">Sign Up</a>
-            </div>
-        </nav>
-    </header>
-
-    <!--Hero Section-->
-    <section class="hero" id="home">
-        <div class="hero-bg"></div>
-        <div class="hero-content">
-            <h1>Premium Fashion</h1>
-            <p>Discover timeless pieces that defines your unique style and elevate your wardrobe</p>
-            <a href="#products" class="cta-btn">Shop Collection</a>
+  <!-- Header -->
+  <header class="rcx-header">
+    <nav class="rcx-nav" aria-label="Main navigation">
+      <a href="index.html" class="rcx-logo" aria-label="RedCox Clothing Home">
+        <span class="logo-red">RedCox</span> <span class="logo-dark">Clothing</span>
+      </a>
+      <ul class="rcx-nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="all-items.html">All Items</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="promote.html" class="nav-promote">Promote Your Business</a></li>
+      </ul>
+      <div class="rcx-nav-actions">
+        <button type="button" class="rcx-cart-btn" id="cartTrigger" aria-label="Open shopping cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="rcx-cart-count cart-count" id="cart-Count">0</span>
+        </button>
+        <div class="rcx-auth-links">
+          <a href="login.html">Login</a>
+          <span class="rcx-auth-divider" aria-hidden="true">|</span>
+          <a href="signup.html">Sign Up</a>
         </div>
+        <button type="button" class="rcx-menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+    <div class="rcx-mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="all-items.html">All Items</a></li>
+        <li><a href="mens.html">Men</a></li>
+        <li><a href="womens.html">Women</a></li>
+        <li><a href="accessories.html">Accessories</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="promote.html">Promote Your Business</a></li>
+      </ul>
+      <div class="rcx-mobile-auth">
+        <a href="login.html">Login</a>
+        <a href="signup.html" class="signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="rcx-page-content">
+
+    <!-- Split Dark Hero Banner -->
+    <section class="rcx-home-hero" id="home">
+      <div class="rcx-home-hero-grid">
+        <div class="rcx-home-hero-copy">
+          <span class="rcx-home-badge"><i class="fas fa-sparkles"></i> New Season 2026 Collection</span>
+          <h1>Fashion That <span class="highlight">Fits Your Vibe</span></h1>
+          <p>Discover timeless everyday essentials, bold streetwear, and refined accessories crafted for comfort, confidence, and fair prices.</p>
+          <div class="rcx-hero-actions" style="justify-content: flex-start;">
+            <a href="all-items.html" class="rcx-btn rcx-btn-primary">
+              <i class="fas fa-bag-shopping"></i> Shop Collection
+            </a>
+            <a href="promote.html" class="rcx-btn rcx-btn-light-outline">
+              <i class="fas fa-bullhorn"></i> Promote With Us
+            </a>
+          </div>
+          <div class="rcx-home-stats">
+            <div class="rcx-home-stat"><strong>12+</strong><span>Curated Essentials</span></div>
+            <div class="rcx-home-stat"><strong>₹999+</strong><span>Free Express Shipping</span></div>
+            <div class="rcx-home-stat"><strong>24/7</strong><span>Customer Support</span></div>
+          </div>
+        </div>
+        <div class="rcx-home-hero-visual">
+          <div class="rcx-home-blob" aria-hidden="true"></div>
+          <img src="images/promote-hoodies.jpg" alt="RedCox Clothing signature hoodie collection on rack">
+        </div>
+      </div>
     </section>
 
-  <!--Products Section-->
-  <section class="products" id="products">
-    <div class="story-section">
-
-  <div class="story-card">
-    <img class="story-img" src="https://www.pixajoy.com.my/blog/wp-content/uploads/2019/08/06_brand-story.jpg" alt="Our Story">
-    <div class="story-text">
-      <h3>Our Story</h3>
-      <p>Welcome to RedCox Clothing, where fashion meets confidence. We believe that every outfit tells a story and every person deserves to express their unique style.</p>
-      <p>From everyday basics to standout pieces, we bring together clothing that feels good to wear and looks good on you, whether you are heading to work, college or a weekend outing.</p>
-      <ul>
-        <li>Clothing for Men and Women</li>
-        <li>Accessories to complete every look</li>
-        <li>New styles added regularly</li>
-      </ul>
-      <a href="about.html">Read More →</a>
-    </div>
-  </div>
-
-  <div class="story-card reverse">
-    <img class="story-img" src="https://shinninglightministries.org/wp-content/uploads/2019/03/Our-Mission-2.jpg" alt="Our Mission">
-    <div class="story-text">
-      <h3>Our Mission</h3>
-      <p>Our mission is to provide stylish, comfortable and quality fashion for everyone at affordable prices.</p>
-      <p>We want shopping to feel simple and enjoyable, so you can find what you love without spending too much or searching for too long.</p>
-      <ul>
-        <li>Stylish designs for every occasion</li>
-        <li>Comfortable fabrics for all-day wear</li>
-        <li>Fair prices that fit your budget</li>
-      </ul>
-      <a href="about.html">Read More →</a>
-    </div>
-  </div>
-
-  <div class="story-card">
-    <img class="story-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYlgK4x0AE4BLrRujaziKRx_JOpeTdZxa_rzHJ--LTjtNj2TaaSuCIq1k&s=10" alt="Why Choose Us">
-    <div class="story-text">
-      <h3>Why Choose Us?</h3>
-      <p>Trendy collections, quality products and affordable fashion, all in one place.</p>
-      <p>Everything on our website is organised by category, so finding your next favourite outfit takes only a few clicks.</p>
-      <ul>
-        <li>Trendy collections</li>
-        <li>Quality products</li>
-        <li>Affordable fashion</li>
-        <li>Easy browsing by category</li>
-      </ul>
-      <a href="all-items.html">Shop Now →</a>
-    </div>
-  </div>
-
-</div>
-    <div class="section-title" style="display:none;">
-        <h2 style="display:none;">Featured Collection</h2>
-        <p style="display:none;">Curated pieces for the modern wardobe</p>
-    </div>
-    <div class="filters" style="display:none;">
-    <button class="filter-btn active" onclick="filterProducts('all')"> All Items</button>
-    <button class="filter-btn" onclick="filterProducts('men')">Mens</button>
-    <button class="filter-btn" onclick="filterProducts('women')">Womens</button>
-    <button class="filter-btn" onclick="filterProducts('accessories')"> Accessories</button>
-    </div>
-    <div class="products-grid" id="productGrid" style="display:none;">
-        <div class="product-card" data-category="men">
-  <img src="images/tshirt.jpg" alt="T-Shirt">
-  <h3>T-Shirt</h3>
-  <p class ="product-prize">₹599</p>
-<button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/polo-shirt.jpg" alt="Polo Shirt">
-  <h3>Polo Shirt</h3>
-  <p class ="product-prize">₹799</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/denim-jacket.jpg" alt="Denim Jacket">
-  <h3>Denim Jacket</h3>
-  <p class ="product-prize">₹1499</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/blazer.jpg" alt="Blazer">
-  <h3>Blazer</h3>
-  <p class ="product-prize">₹2499</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/sweater.jpg" alt="Sweater">
-  <h3>Sweater</h3>
-  <p class ="product-prize">₹999</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="men">
-  <img src="images/trousers.jpg" alt="Trousers">
-  <h3>Trousers</h3>
-  <p class ="product-prize">₹1199</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="women">
-  <img src="images/dress.jpg" alt="Dress">
-  <h3>Dress</h3>
-  <p class ="product-prize">₹1799</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="women">
-  <img src="images/blouse.jpg" alt="Blouse">
-  <h3>Blouse</h3>
-  <p class ="product-prize">₹899</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="accessories">
-  <img src="images/bag.jpg" alt="Handbag">
-  <h3>Handbag</h3>
-  <p class ="product-prize">₹1299</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="accessories">
-  <img src="images/backpack.jpg" alt="Backpack">
-  <h3>Backpack</h3>
-  <p class ="product-prize">₹1099</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="accessories">
-  <img src="images/sunglasses.jpg" alt="Sunglasses">
-  <h3>Sunglasses</h3>
-  <p class ="product-prize">₹699</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-<div class="product-card" data-category="accessories">
-  <img src="images/watch.jpg" alt="Watch">
-  <h3>Watch</h3>
-  <p class ="product-prize">₹1999</p>
-  <button class="add-to-cart">Add to Cart</button>
-</div>
-        
-    </div>
-  </section>
-
-  <!-- Cart modal -->
-    <div class="cart-Modal" id="cartModal">
-        <div class="cart-content">
-            <div class="cart-header">
-                <h3><i class="fas fa-shopping-bag"></i> Shopping Cart</h3>
-                <button class="close-cart" onclick="toggleCart()"><i class="fas fa-times"></i></button>
-            </div>
-
-            <div class="cartItems">
-                <div class="empty-cart">
-                    <div class="empty-cart-icon"><i class="fas fa-shopping-cart"></i></div>
-                    <p> Your Cart is empty</p>
-                </div>
-            </div>
-            <div class="cart-total" id="cartTotal">
-                <div class="total-price" id="totalPrice">Total:$0.00</div>
-                <button class="checkout-btn" onclick="showCheckout()">Proceed to Checkout</button>
-            </div>
-
-            <div class="checkout-form" id="checkoutForm">
-                <button class="back-to-cart" onclick="hideCheckout()"><i class="fas fa-arrow-left"></i>Back to Cart</button>
-                <form onsubmit="processOrder(event)">
-                    <div class="form-section">
-                        <h4><i class="fas fa-shopping-box"></i> Shipping Information</h4>
-                        <div class="form-group">
-                            <label for="fullName">Full Name</label>
-                            <input type="text" id ="fullName" name="fullName" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id ="email" name="email" required>
-                        </div>
-                         <div class="form-group">
-                            <label for="address"> Address</label>
-                            <input type="email" id ="address" name="address" required>
-                        </div>
-                         <div class="form-row">
-                             <div class="form-group">
-                            <label for="city">City</label>
-                            <input type="text" id ="city" name="city" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="zipCode">Zip Code</label>
-                            <input type="text" id ="zipCode" name="zipCode" required>
-                        </div>
-                         </div>
-                         <div class="form-group">
-                            <label for="country">Country</label>
-                            <select name="country" id="country" required>
-                                <option value="">Select Country</option>
-                                <option value="US">United State America</option>
-                                <option value="CA">Canada</option>
-                                <option value="UK">United kingdom</option>
-                                <option value="IND">India</option>
-                                <option value="FR">France</option>
-                                <option value="DE">Denmark</option>
-                                <option value="SL">Sri lanka</option>
-                                <option value="ES">Spain</option>
-                                <option value="IT">Italy</option>
-                                <option value="NL">Netherlands</option>
-                                <option value="JP">Japan</option>
-                            </select>
-                         </div>
-
-                         <div class="form-section">
-                            <h4><i class="fas fa-credit-card"></i>Payment Information</h4>
-                            <div class="payment-methods">
-                                <div class="payment-method active" onclick="selectPayment('credit')"><i class="fas fa-credit-cart"></i> Credit Card</div>
-                                <div class="payment-method" onclick="selectPayment('paypal')"><i class="fab fa-paypal"></i> Credit Card </div>
-                                <div class="payment-method" onclick="selectPayment('apple')"><i class="fab fa-apple-pay"></i>Credit Card</div>
-                            </div>
-
-                            <div class="creditCardForm">
-                                <div class="form-group">
-                                    <label for="cardNumber">Card Number</label>
-                                    <input type="text" id="cardNumber" name="cardNumber"  placeholder="1234 5676 7890 4589" required>
-                                </div>
-                                <div class="form-row">
-                                    <div class="form-group">
-                                    <label for="expiryDate">Expiry Date</label>
-                                    <input type="text" id="expiryDate" name="expiryDate"  placeholder="MM/YY" required>
-                                </div>
-                                <div class="form-group">
-                                    <label for="cardName"> Name on Card</label>
-                                    <input type="text" id="cardName" name="cardName"  placeholder="" required>
-                                </div>
-
-                                </div>
-                            </div>
-                         </div>
-
-                         <div class="total-price" id="checkoutTotal">Total:$0.00</div>
-                         <button type="submit" class="place-order-btn"><i class="fas fa-rocket"></i> Order</button>
-                         </form>
-                    </div>
-                
-            </div>
-    </div>
-
-    <!-- footer -->
-     <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-links">
-                <a href="#privacy">Privacy Policy</a>
-                <a href="#terms">Terms of Services</a>
-                <a href="#returns">Returns & Exchange</a>
-                <a href="#shipping">Shipping Info</a>
-                <a href="#support"> Customer Support</a>
-            </div>
-            <p> &copy; 2026 Luxe Premium Fashion. All Rights reserved</p>
+    <!-- Featured Categories -->
+    <section class="rcx-section">
+      <div class="rcx-container">
+        <div class="rcx-section-head">
+          <span class="rcx-eyebrow"><i class="fas fa-layer-group"></i> Shop By Category</span>
+          <h2>Curated <span class="accent">Collections</span></h2>
+          <p>Explore neatly organised styles across Men, Women, and Accessories.</p>
         </div>
-     </footer>
-   
 
+        <div class="rcx-cat-grid">
+          <a href="mens.html" class="rcx-cat-card">
+            <img src="images/denim-jacket.jpg" alt="Men's Collection">
+            <div class="rcx-cat-overlay">
+              <h3>Men's Wear</h3>
+              <p>T-shirts, polos, jackets, blazers &amp; trousers.</p>
+              <span class="rcx-cat-link">Explore Men <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </a>
+
+          <a href="womens.html" class="rcx-cat-card">
+            <img src="images/dress.jpg" alt="Women's Collection">
+            <div class="rcx-cat-overlay">
+              <h3>Women's Wear</h3>
+              <p>Effortless dresses &amp; chic everyday blouses.</p>
+              <span class="rcx-cat-link">Explore Women <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </a>
+
+          <a href="accessories.html" class="rcx-cat-card">
+            <img src="images/bag.jpg" alt="Accessories Collection">
+            <div class="rcx-cat-overlay">
+              <h3>Accessories</h3>
+              <p>Handbags, backpacks, sunglasses &amp; watches.</p>
+              <span class="rcx-cat-link">Explore Accessories <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="rcx-section rcx-section-white" id="products">
+      <div class="rcx-container">
+        <div class="rcx-section-head">
+          <span class="rcx-eyebrow"><i class="fas fa-fire"></i> Trending Now</span>
+          <h2>Most Loved <span class="accent">Picks</span></h2>
+          <p>Popular RedCox pieces ready to elevate your everyday wardrobe.</p>
+        </div>
+
+        <div class="rcx-products-grid">
+          <article class="rcx-product-card">
+            <div class="rcx-product-media">
+              <span class="rcx-product-badge">Bestseller</span>
+              <img src="images/denim-jacket.jpg" alt="Denim Jacket">
+            </div>
+            <div class="rcx-product-body">
+              <h3>Denim Jacket</h3>
+              <div class="rcx-product-meta">
+                <span class="rcx-product-price">₹1,499</span>
+                <span class="rcx-product-cat-tag">Men</span>
+              </div>
+              <button type="button" class="rcx-add-btn" data-product-id="denim-jacket" data-product-name="Denim Jacket" data-product-price="1499" data-product-category="men" data-product-image="images/denim-jacket.jpg">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="rcx-product-card">
+            <div class="rcx-product-media">
+              <span class="rcx-product-badge">New</span>
+              <img src="images/dress.jpg" alt="Dress">
+            </div>
+            <div class="rcx-product-body">
+              <h3>Dress</h3>
+              <div class="rcx-product-meta">
+                <span class="rcx-product-price">₹1,799</span>
+                <span class="rcx-product-cat-tag">Women</span>
+              </div>
+              <button type="button" class="rcx-add-btn" data-product-id="dress" data-product-name="Dress" data-product-price="1799" data-product-category="women" data-product-image="images/dress.jpg">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="rcx-product-card">
+            <div class="rcx-product-media">
+              <span class="rcx-product-badge">Classic</span>
+              <img src="images/blazer.jpg" alt="Blazer">
+            </div>
+            <div class="rcx-product-body">
+              <h3>Blazer</h3>
+              <div class="rcx-product-meta">
+                <span class="rcx-product-price">₹2,499</span>
+                <span class="rcx-product-cat-tag">Men</span>
+              </div>
+              <button type="button" class="rcx-add-btn" data-product-id="blazer" data-product-name="Blazer" data-product-price="2499" data-product-category="men" data-product-image="images/blazer.jpg">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </article>
+
+          <article class="rcx-product-card">
+            <div class="rcx-product-media">
+              <span class="rcx-product-badge">Trending</span>
+              <img src="images/watch.jpg" alt="Watch">
+            </div>
+            <div class="rcx-product-body">
+              <h3>Watch</h3>
+              <div class="rcx-product-meta">
+                <span class="rcx-product-price">₹1,899</span>
+                <span class="rcx-product-cat-tag">Accessories</span>
+              </div>
+              <button type="button" class="rcx-add-btn" data-product-id="watch" data-product-name="Watch" data-product-price="1899" data-product-category="accessories" data-product-image="images/watch.jpg">
+                <i class="fas fa-shopping-cart"></i> Add to Cart
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 2.2rem;">
+          <a href="all-items.html" class="rcx-btn rcx-btn-outline">
+            View All 12 Items <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section class="rcx-section">
+      <div class="rcx-container">
+        <div class="rcx-story-stack">
+          <div class="rcx-story-card">
+            <div class="rcx-story-media">
+              <img src="images/story.jpg" alt="Inside RedCox Clothing studio store">
+            </div>
+            <div class="rcx-story-copy">
+              <span class="rcx-eyebrow">Our Story</span>
+              <h3>Where Fashion Meets Confidence</h3>
+              <p>Welcome to RedCox Clothing, where fashion meets confidence. We believe every outfit tells a story and every person deserves to express their unique style.</p>
+              <p>From everyday basics to standout pieces, we bring together clothing that feels good to wear and looks great on you — for work, college, or weekend outings.</p>
+              <ul class="rcx-story-list">
+                <li><i class="fas fa-check-circle"></i> Clothing for Men and Women</li>
+                <li><i class="fas fa-check-circle"></i> Accessories to complete every look</li>
+                <li><i class="fas fa-check-circle"></i> Fresh styles added regularly</li>
+              </ul>
+              <a href="about.html" class="rcx-btn rcx-btn-dark">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <div class="rcx-story-card reverse">
+            <div class="rcx-story-media contain">
+              <img src="images/blouse.jpg" alt="Quality fashion curated by RedCox">
+            </div>
+            <div class="rcx-story-copy">
+              <span class="rcx-eyebrow">Our Mission</span>
+              <h3>Stylish, Comfortable &amp; Fairly Priced</h3>
+              <p>Our mission is to provide stylish, comfortable and quality fashion for everyone at affordable prices — keeping shopping simple and enjoyable.</p>
+              <ul class="rcx-story-list">
+                <li><i class="fas fa-check-circle"></i> Stylish designs for every occasion</li>
+                <li><i class="fas fa-check-circle"></i> Comfortable fabrics for all-day wear</li>
+                <li><i class="fas fa-check-circle"></i> Easy browsing organised by category</li>
+              </ul>
+              <a href="all-items.html" class="rcx-btn rcx-btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promote Your Business CTA Banner -->
+    <section class="rcx-section" style="padding-top: 0;">
+      <div class="rcx-container">
+        <div class="rcx-cta-banner">
+          <div>
+            <h2>Want to <span class="highlight">Promote Your Business</span> With Us?</h2>
+            <p>Collaborate, feature your brand, or run exclusive offers with RedCox Clothing's growing fashion community.</p>
+          </div>
+          <a href="promote.html" class="rcx-btn rcx-btn-primary">
+            <i class="fas fa-bullhorn"></i> Get Started
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Strip -->
+    <section class="rcx-benefits" aria-label="Store benefits">
+      <div class="rcx-benefits-grid">
+        <div class="rcx-benefit"><i class="fas fa-shield-halved"></i><span>Trusted Brand</span></div>
+        <div class="rcx-benefit"><i class="fas fa-truck-fast"></i><span>Fast Delivery</span></div>
+        <div class="rcx-benefit"><i class="fas fa-tag"></i><span>Best Prices</span></div>
+        <div class="rcx-benefit"><i class="fas fa-headset"></i><span>24/7 Support</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Common Footer -->
+  <footer class="rcx-footer">
+    <div class="rcx-footer-top">
+      <div class="rcx-footer-brand">
+        <a href="index.html" class="rcx-footer-logo">
+          <span class="logo-red">RedCox</span> <span class="logo-light">Clothing</span>
+        </a>
+        <p>Fashion that fits your vibe. Modern essentials for Men, Women &amp; Accessories at fair prices.</p>
+        <div class="rcx-footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Shop</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="all-items.html">All Items</a></li>
+          <li><a href="mens.html">Men</a></li>
+          <li><a href="womens.html">Women</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Company</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="promote.html">Promote Your Business</a></li>
+        </ul>
+      </div>
+      <div class="rcx-footer-col">
+        <h4>Contact</h4>
+        <ul class="rcx-footer-links">
+          <li><a href="mailto:support@redcox.com"><i class="fas fa-envelope"></i> support@redcox.com</a></li>
+          <li><a href="tel:+919876543210"><i class="fas fa-phone"></i> +91 98765 43210</a></li>
+          <li><span class="rcx-footer-contact-line"><i class="fas fa-location-dot"></i> Indore, MP – 452001</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rcx-footer-bottom">
+      <span>&copy; 2026 RedCox Clothing. All rights reserved.</span>
+      <span>Made with style in Indore, India.</span>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
 </body>
 </html>
